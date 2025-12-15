@@ -1,4 +1,4 @@
 [build]
-  base = "project-ascender"
-  publish = "dist"
-  command = "npm run build"
+  base = "."
+  publish = "project-ascender/dist"
+  command = "cd project-ascender && npm run build"
